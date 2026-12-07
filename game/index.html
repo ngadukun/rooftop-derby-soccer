@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Rooftop Derby — 3v3 Street Soccer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b0e1a; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: "Trebuchet MS", Verdana, sans-serif; overflow: hidden; }
+  #wrap { position: relative; width: min(100vw, 1280px, calc((100vh - 28px) * 1.6)); }
+  canvas { display: block; width: 100%; height: auto; background: #101736; cursor: pointer; }
+  #hint { color: #8fa3d9; text-align: center; font-size: 13px; padding: 6px 0 0 0; letter-spacing: .04em; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="hint">Move: WASD / Arrow keys &nbsp;·&nbsp; Shoot: SPACE &nbsp;·&nbsp; Pass: X &nbsp;·&nbsp; Start / Restart: ENTER</div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
