@@ -1,8 +1,8 @@
 # Rooftop Derby — 3v3 Street Soccer
 
-[![Competition](https://make.fun/badge/best-soccer-game-20261207-1600/ngadukun/rooftop-derby-soccer/competition)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![Rank](https://make.fun/badge/best-soccer-game-20261207-1600/ngadukun/rooftop-derby-soccer/rank)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![Reward](https://make.fun/badge/best-soccer-game-20261207-1600/ngadukun/rooftop-derby-soccer/reward)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/ngadukun/rooftop-derby-soccer/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/ngadukun/rooftop-derby-soccer/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 A fast 3v3 street-soccer match on a rain-slick rooftop pitch at dusk, under neon
 floodlights. You play striker #9 for the cyan team against the red Rivals: dribble,
