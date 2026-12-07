@@ -23,8 +23,14 @@ function copyTree(src, dest) {
   }
 }
 
-if (existsSync(outDir)) rmSync(outDir, { recursive: true, force: true });
-mkdirSync(outDir, { recursive: true });
+if (existsSync(outDir)) {
+  // Clear only the entries inside the output dir — never remove, recreate,
+  // or chmod the dir itself: the grader runs as uid 65534 with /output a
+  // root-owned mount point, so rmSync(outDir) fails EACCES.
+  for (const name of readdirSync(outDir)) rmSync(join(outDir, name), { recursive: true, force: true });
+} else {
+  mkdirSync(outDir, { recursive: true });
+}
 copyTree(join(here, 'game'), join(outDir, 'game'));
 copyTree(join(here, 'screenshots'), join(outDir, 'screenshots'));
 
